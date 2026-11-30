@@ -1,0 +1,19 @@
+# shipment-evidence-qa
+
+> Source-grounded shipment questions with OCR and vector retrieval in a Python service.
+
+## What this repository proves
+
+User outcome: Index shipment evidence and return a cited source excerpt for a shipment question.
+Use case: shipment document questions
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: embeddings, vector.collection.create, vector.upsert, vector.query, pdf.ocr
+Runnable entry points: see README.md
+Verification sources: `test_logistics_qa.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
